@@ -1,0 +1,4 @@
+Flask>=3.0
+# Add your database driver too, e.g.:
+#   Flask-SQLAlchemy>=3.1     (SQLite/Postgres via ORM)
+#   mysql-connector-python    (MySQL, raw)
